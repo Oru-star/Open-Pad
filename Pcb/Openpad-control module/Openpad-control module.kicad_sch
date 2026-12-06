@@ -1652,10 +1652,6 @@
 		(uuid "058ec71d-6cd1-45d8-9ab4-f3a9abd34f93")
 	)
 	(no_connect
-		(at 152.4 106.68)
-		(uuid "3ab7ca8b-68c9-4ef6-bcf9-6e94e20eafd1")
-	)
-	(no_connect
 		(at 152.4 119.38)
 		(uuid "b896f375-9296-434c-9e62-536dc4cff52a")
 	)
@@ -1709,7 +1705,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 104.14) (xy 154.94 104.14)
+			(xy 152.4 104.14) (xy 168.91 104.14)
 		)
 		(stroke
 			(width 0)
@@ -11950,6 +11946,30 @@
 			)
 		)
 	)
+	(global_label "GESTURE_INT"
+		(shape input)
+		(at 152.4 106.68 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2deac3ad-c6ed-4f2b-bb3d-3f906b59b97a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 167.6013 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "I2S0_BCLK"
 		(shape input)
 		(at 69.85 30.48 180)
@@ -12360,7 +12380,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 154.94 104.14 0)
+		(at 168.91 104.14 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12370,7 +12390,7 @@
 		(dnp no)
 		(uuid "0b8e22e0-6c0a-4d88-bd03-8d775c5c11d6")
 		(property "Reference" "#PWR09"
-			(at 154.94 110.49 0)
+			(at 168.91 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12381,7 +12401,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 156.718 106.68 0)
+			(at 170.688 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12391,7 +12411,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 154.94 104.14 0)
+			(at 168.91 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12402,7 +12422,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 154.94 104.14 0)
+			(at 168.91 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12413,7 +12433,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 154.94 104.14 0)
+			(at 168.91 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

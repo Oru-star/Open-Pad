@@ -685,7 +685,7 @@
         "uuid": "ab1b4bc0-09e8-409e-9de5-e1b2e0925d2d"
       }
     ],
-    "used_designators": "AE1,L1-4,T1,#PWR11-170,C1-76,U1-20,#FLG1-6,R1-48,J1-20,J3(ORANGE\\-PI\\-ZERO\\-3W)1,IR1-8,PCB_NFC_ANT1,X1,SW1-2,TP1,Y1,D1-2,#SYM1,Q1",
+    "used_designators": "AE1,L1-4,T1,#PWR11-171,C1-76,U1-20,#FLG1-6,R1-48,J1-21,J3(ORANGE\\-PI\\-ZERO\\-3W)1,IR1-8,PCB_NFC_ANT1,X1,SW1-2,TP1,Y1,D1-2,#SYM1,Q1",
     "variants": []
   },
   "sheets": [
