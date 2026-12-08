@@ -13273,25 +13273,24 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "c9147ea6-1355-48ce-ae64-65faf28639ba")
 		(property "Reference" "U9"
-			(at 172.72 19.05 0)
+			(at 172.72 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.762 0.762)
 				)
 			)
 		)
 		(property "Value" "MIC2026A-1YM"
-			(at 172.72 21.59 0)
+			(at 172.974 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.016 1.016)
 				)
 			)
 		)

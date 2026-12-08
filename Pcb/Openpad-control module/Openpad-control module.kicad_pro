@@ -526,7 +526,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "../../Step's/Openpad-control module.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
