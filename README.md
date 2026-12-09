@@ -159,14 +159,16 @@ The goal is to have one Device for home controls, environmental information, pre
 | `TP1` | 1 | TestPoint |
 | `X1` | 1 | XRCGB27M120F3M10R0_C338245(27.12MHz) |
 | `Y1` | 1 | 24.000MHz |
+| `PCB-FAB-1` | 1 | PCB fabrication + solder-paste stencil — US$50 |
 
+
+PCB fabrication, including the solder-paste stencil, is budgeted at **US$50**. This is a fabrication cost and is separate from the component prices in the detailed BOM.
 
 ## Assembly guide
 
-1. Get the pcb's Fabricated.
-2. Get the components from the bom file added in the repo.
-3. Inspect the fabricated pcb and looks for any damages and faults.
-4. If everything is correct start assembly of all the smd componets first uisng the hotplate or the hot air gun and solder the remaining tht components using the soldring gun.
-5. Send the step files for prints and get them ready till then flash the firmware in the memorycard .
-6. Connect the Orange Pi, display and peripherals one at a time, test each component, and complete a final fit and power-on check then plug the memory card in and try using it!!
-
+1. Get the PCB fabricated.
+2. Get the components from the BOM file added in the repo.
+3. Inspect the fabricated PCB and look for any damage or faults.
+4. If everything is correct, start assembly with all the SMD components using a hotplate or hot-air gun. Solder the remaining through-hole components using a soldering iron.
+5. Send the STEP files for printing and get the enclosure parts ready. Meanwhile, flash the firmware to the memory card.
+6. Connect the Orange Pi, display and peripherals one at a time, test each component, complete a final fit and power-on check, then insert the memory card and try it out.
