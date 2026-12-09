@@ -160,7 +160,6 @@ The goal is to have one Device for home controls, environmental information, pre
 | `X1` | 1 | XRCGB27M120F3M10R0_C338245(27.12MHz) |
 | `Y1` | 1 | 24.000MHz |
 
-The simplified table omits package details and supplier links to keep it readable. Use the separate `OpenPad_FINAL_BOM.csv` for footprints, manufacturer/part fields, purchase links and the available price entries. The currently priced entries total ₹27,420.30; this is a priced subtotal, not the complete project cost, because several BOM lines still have no price.
 
 ## Assembly guide
 
