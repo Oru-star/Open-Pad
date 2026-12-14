@@ -1,83 +1,84 @@
-﻿Reference,Qty,Component / value
-SPK-1 to SPK-4,4,"FT5030DS0820 — 8 Ω, 2 W speaker"
-SBC-1,1,"Orange Pi Zero 3W — 4 GB LPDDR5, Allwinner A733"
-MIC-ARRAY-1,1,Waveshare microphone array — exact model to confirm
-BAT-1 to BAT-8,8,"21700 Li-ion cell, 5000 mAh, flat-top"
-"D1,D2",2,LED
-"IR1,IR2,IR3,IR4,IR5,IR6,IR7,IR8",8,TSAL6200
-Q1,1,AO3400A
-U1,1,SHT45-AD1B-R2
-U2,1,SGP41-D-R4
-U3,1,MP2155GQ-P
-U4,1,PN7160A1HN/C100
-U5,1,RF-BM-2652P2I
-U6,1,74AHCT125
-U7,1,USB2517-JZX
-U8,1,AT24C02BS(GMIC)
-"U9,U12,U13,U14",4,MIC2026A-1YM
-"U10,U11",2,USBLC6-2SC6
-"U15,U16,U17,U18",4,MAX98357A
-U19,1,TSMP98000
-U20,1,TS3USB221ARSER
-DISPLAY-1,1,Waveshare 7-inch QLED 1024×600 capacitive touch display
-UPS-1,1,"Waveshare UPS HAT (E) — 4×21700, 5 V / 6 A"
-J1,1,Conn_01x04
-J2,1,Conn_Coaxial_Small
-J3,1,Ups-hat-female
-J3(ORANGE-PI-ZERO-3W)1,1,Orange Pi Zero 3W - 40-Pin GPIO
-J4,1,Debug pads
-J5,1,ZIGBEE_UART
-J6,1,Conn_01x03
-J7,1,Conn_01x06_Pin
-"J8,J9",2,USB_C_Receptacle_USB2.0_16P
-"J10,J11,J12,J13,J14",5,USB_A
-"J15,J16,J17,J18",4,Conn_01x02_Pin
-"J19,J20",2,Conn_01x04_Pin
-J21,1,Conn_01x05
-SW1,1,SW_Push
-SW2,1,SW_DPST
-"C1,C5,C12,C28,C33,C36,C71,C73,C75,C76",10,100nF
-"C2,C3,C7,C57,C58,C59,C60,C61,C74",9,1uF
-"C4,C6",2,4.7uF
-"C8,C9,C10,C11",4,2.2uF
-"C13,C14",2,750pF
-"C15,C18",2,1000pF
-C16,1,58pF
-"C17,C19,C20,C21,C22",5,68pF
-"C23,C24",2,39pF
-"C25,C26",2,10pf
-"C27,C72",2,100uF
-"C29,C30",2,22uF
-"C31,C35",2,10uF
-C32,1,32uF
-"C34,C38,C39,C40,C41,C42,C43,C44,C47,C48,C50,C51,C53,C56,C62,C63,C64,C65",18,0.1uF
-C37,1,1000uF
-"C45,C46,C49,C52",4,1.0uF
-"C54,C55",2,33pF
-"C66,C67,C68,C69",4,10uF
-C70,1,4.7uF
-R1,1,4.7R
-"R2,R3,R4,R24,R28,R31,R32,R37,R48",9,10K
-"R5,R6",2,2.2K
-"R7,R8",2,0R
-"R9,R10",2,2.7
-R11,1,820K
-R12,1,143K
-"R13,R14,R21",3,330
-"R15,R16,R22,R23,R33",5,100K
-R17,1,1Meg
-"R18,R19",2,10k
-R20,1,12K
-R25,1,1K
-"R26,R27,R29,R30",4,56K
-R34,1,4.7K
-"R35,R36",2,100
-"R38,R39,R40,R41,R42,R43,R44,R45",8,43R
-"R46,R47",2,50R
-"L1,L2",2,160nH
-L3,1,PNLS4030-3R3
-T1,1,DXW21BN2511NL
-TP1,1,TestPoint
-X1,1,XRCGB27M120F3M10R0_C338245(27.12MHz)
-Y1,1,24.000MHz
-PCB-FAB-1,1,"PCB fabrication + solder-paste stencil — US$50"
+Reference,Qty,Component / value,Unit price (USD),Extended price (USD),Price type
+SPK-1 to SPK-4,4,"FT5030DS0820 — 8 Ω, 2 W speaker",1.80,7.20,Estimate
+SBC-1,1,"Orange Pi Zero 3W — 4 GB LPDDR5, Allwinner A733",55.99,55.99,Listed
+MIC-ARRAY-1,1,Waveshare microphone array — exact model to confirm,30.00,30.00,Estimate
+BAT-1 to BAT-8,8,"21700 Li-ion cell, 5000 mAh, flat-top",7.50,60.00,Estimate
+"D1,D2",2,LED,0.10,0.20,Estimate
+"IR1,IR2,IR3,IR4,IR5,IR6,IR7,IR8",8,TSAL6200,0.45,3.60,Estimate
+Q1,1,AO3400A,0.15,0.15,Estimate
+U1,1,SHT45-AD1B-R2,4.50,4.50,Estimate
+U2,1,SGP41-D-R4,7.50,7.50,Estimate
+U3,1,MP2155GQ-P,1.50,1.50,Estimate
+U4,1,PN7160A1HN/C100,5.50,5.50,Estimate
+U5,1,RF-BM-2652P2I,9.00,9.00,Estimate
+U6,1,74AHCT125,0.45,0.45,Estimate
+U7,1,USB2517-JZX,4.80,4.80,Estimate
+U8,1,AT24C02BS(GMIC),0.30,0.30,Estimate
+"U9,U12,U13,U14",4,MIC2026A-1YM,1.80,7.20,Estimate
+"U10,U11",2,USBLC6-2SC6,0.50,1.00,Estimate
+"U15,U16,U17,U18",4,MAX98357A,2.90,11.60,Estimate
+U19,1,TSMP98000,1.50,1.50,Estimate
+U20,1,TS3USB221ARSER,0.90,0.90,Estimate
+DISPLAY-1,1,Waveshare 7-inch QLED 1024×600 capacitive touch display,55.99,55.99,Listed
+UPS-1,1,"Waveshare UPS HAT (E) — 4×21700, 5 V / 6 A",32.99,32.99,Listed
+J1,1,Conn_01x04,0.20,0.20,Estimate
+J2,1,Conn_Coaxial_Small,0.60,0.60,Estimate
+J3,1,Ups-hat-female,1.50,1.50,Estimate
+J3(ORANGE-PI-ZERO-3W)1,1,Orange Pi Zero 3W - 40-Pin GPIO,1.00,1.00,Estimate
+J4,1,Debug pads,0.00,0.00,Estimate
+J5,1,ZIGBEE_UART,0.20,0.20,Estimate
+J6,1,Conn_01x03,0.15,0.15,Estimate
+J7,1,Conn_01x06_Pin,0.25,0.25,Estimate
+"J8,J9",2,USB_C_Receptacle_USB2.0_16P,0.60,1.20,Estimate
+"J10,J11,J12,J13,J14",5,USB_A,0.55,2.75,Estimate
+"J15,J16,J17,J18",4,Conn_01x02_Pin,0.10,0.40,Estimate
+"J19,J20",2,Conn_01x04_Pin,0.20,0.40,Estimate
+J21,1,Conn_01x05,0.20,0.20,Estimate
+SW1,1,SW_Push,0.15,0.15,Estimate
+SW2,1,SW_DPST,1.00,1.00,Estimate
+"C1,C5,C12,C28,C33,C36,C71,C73,C75,C76",10,100nF,0.02,0.20,Estimate
+"C2,C3,C7,C57,C58,C59,C60,C61,C74",9,1uF,0.03,0.27,Estimate
+"C4,C6",2,4.7uF,0.06,0.12,Estimate
+"C8,C9,C10,C11",4,2.2uF,0.05,0.20,Estimate
+"C13,C14",2,750pF,0.03,0.06,Estimate
+"C15,C18",2,1000pF,0.02,0.04,Estimate
+C16,1,58pF,0.03,0.03,Estimate
+"C17,C19,C20,C21,C22",5,68pF,0.03,0.15,Estimate
+"C23,C24",2,39pF,0.03,0.06,Estimate
+"C25,C26",2,10pf,0.03,0.06,Estimate
+"C27,C72",2,100uF,0.30,0.60,Estimate
+"C29,C30",2,22uF,0.12,0.24,Estimate
+"C31,C35",2,10uF,0.08,0.16,Estimate
+C32,1,32uF,0.12,0.12,Estimate
+"C34,C38,C39,C40,C41,C42,C43,C44,C47,C48,C50,C51,C53,C56,C62,C63,C64,C65",18,0.1uF,0.02,0.36,Estimate
+C37,1,1000uF,0.60,0.60,Estimate
+"C45,C46,C49,C52",4,1.0uF,0.03,0.12,Estimate
+"C54,C55",2,33pF,0.03,0.06,Estimate
+"C66,C67,C68,C69",4,10uF,0.08,0.32,Estimate
+C70,1,4.7uF,0.06,0.06,Estimate
+R1,1,4.7R,0.02,0.02,Estimate
+"R2,R3,R4,R24,R28,R31,R32,R37,R48",9,10K,0.02,0.18,Estimate
+"R5,R6",2,2.2K,0.02,0.04,Estimate
+"R7,R8",2,0R,0.01,0.02,Estimate
+"R9,R10",2,2.7,0.02,0.04,Estimate
+R11,1,820K,0.02,0.02,Estimate
+R12,1,143K,0.02,0.02,Estimate
+"R13,R14,R21",3,330,0.02,0.06,Estimate
+"R15,R16,R22,R23,R33",5,100K,0.02,0.10,Estimate
+R17,1,1Meg,0.02,0.02,Estimate
+"R18,R19",2,10k,0.02,0.04,Estimate
+R20,1,12K,0.02,0.02,Estimate
+R25,1,1K,0.02,0.02,Estimate
+"R26,R27,R29,R30",4,56K,0.02,0.08,Estimate
+R34,1,4.7K,0.02,0.02,Estimate
+"R35,R36",2,100,0.02,0.04,Estimate
+"R38,R39,R40,R41,R42,R43,R44,R45",8,43R,0.02,0.16,Estimate
+"R46,R47",2,50R,0.02,0.04,Estimate
+"L1,L2",2,160nH,0.40,0.80,Estimate
+L3,1,PNLS4030-3R3,0.70,0.70,Estimate
+T1,1,DXW21BN2511NL,1.50,1.50,Estimate
+TP1,1,TestPoint,0.05,0.05,Estimate
+X1,1,XRCGB27M120F3M10R0_C338245(27.12MHz),0.60,0.60,Estimate
+Y1,1,24.000MHz,0.40,0.40,Estimate
+PCB-FAB-1,1,PCB fabrication + solder-paste stencil — US$50,50.00,50.00,Listed
+TOTAL,,"All lines; excludes shipping, import duty and assembly",,370.69,
